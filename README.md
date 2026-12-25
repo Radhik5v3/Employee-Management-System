@@ -1,97 +1,100 @@
-# Employee-Management-System
-A Java console-based Employee Management System developed using Object-Oriented Programming (OOP) concepts like Encapsulation, Inheritance, Polymorphism, and Abstraction.
 # Employee Management System
 
-## 📌 Project Overview
-The Employee Management System is a Java console-based application developed using Object-Oriented Programming (OOP) concepts. It helps manage employee records, departments, and HR services through a simple menu-driven interface. The project demonstrates the implementation of Encapsulation, Inheritance, Polymorphism, and Abstraction in Java. 0
+A web-based Employee Management System designed to simplify employee data management through a secure admin login and an interactive dashboard.
 
----
+## 🌐 Live Demo
+
+[Click here to view the Employee Management System](https://radhik5v3.github.io/Employee-Management-System/)
+
+## 📌 Project Overview
+
+The Employee Management System helps administrators efficiently manage employee information in one place.
+
+The application allows the admin to add, view, update, and delete employee records. It uses Supabase for database storage and authentication.
+
+## 🎯 Problem Statement
+
+Managing employee information manually can be time-consuming and difficult to maintain.
+
+This project provides a simple digital solution to organize employee records, reduce manual work, and improve data management.
 
 ## 🚀 Features
-- Add Employee
-- View Employees
-- Add Department
-- View Departments
-- Assign Employee to Department
-- Add HR Services
-- Menu-Driven Console Application
 
----
+- Admin Login and Authentication
+- Interactive Employee Dashboard
+- Add New Employees
+- View Employee Details
+- Update Employee Information
+- Delete Employee Records
+- Supabase Database Integration
+- Data Persistence
+- Admin-only Database Access
+- Logout Functionality
 
-## 💻 Technologies Used
-- Java
-- Object-Oriented Programming (OOP)
-- ArrayList
-- Scanner Class
+## 🛠️ Technologies Used
 
----
-
-## 🧠 OOP Concepts Used
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Abstraction
-
----
+| Technology | Purpose |
+|---|---|
+| HTML | Website Structure |
+| CSS | Website Styling |
+| JavaScript | Application Logic |
+| Supabase | Authentication and Database |
+| GitHub | Version Control |
+| GitHub Pages | Website Hosting |
 
 ## 📂 Project Structure
 
-```
-Employee-Management-System
+```text
+Employee-Management-System/
 │
-├── Main.java
-├── Person.java
-├── Employee.java
+├── index.html
+├── login.html
+├── login.js
+├── dashboard.html
+├── style.css
+├── script.js
+├── supabase.js
 ├── Company.java
-├── Department.java
-├── HRService.java
+├── Employee.java
+├── HRservice.java
+├── Main.java
+├── Person1.java
 ├── Service.java
-├── README.md
-└── Screenshots
+└── README.md
 ```
 
----
+## 🔐 Security
 
-## ▶️ How to Run
-1. Download or clone this repository.
-2. Open the project in Eclipse, IntelliJ IDEA, or VS Code.
-3. Compile all Java files.
-4. Run `Main.java`.
-5. Select options from the menu to manage employees.
+- Admin authentication using Supabase Auth.
+- Row Level Security (RLS) enabled.
+- Employee database operations restricted to the configured admin UID.
+- Public user registration disabled.
 
----
+## ⚙️ How to Run
 
-## 📸 Sample Output
-- Employee Added Successfully
-- Department Added Successfully
-- Employee Assigned Successfully
-- View Employees
-- View Departments
-- View HR Services
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Configure your Supabase project URL and publishable key in `supabase.js`.
+4. Open `login.html` using a local development server.
+5. Login using your configured admin account.
 
-(Upload your project screenshots inside a **Screenshots** folder and add them here.)
+## 🔮 Future Enhancements
 
----
+- Employee Profile Management
+- Search and Filter Employees
+- Department-wise Employee Management
+- Employee Attendance Tracking
+- Salary Management
+- Report Generation
 
-## 🎯 Future Enhancements
-- MySQL Database Integration
-- Java Swing/JavaFX GUI
-- Spring Boot Web Application
-- Employee Analytics
-- Attendance Management
-- Role-Based Access Control
-- Email Notification System 1
+## 👩‍💻 Developer
 
----
+**Radhik Sapalapalli**
 
-## 👨‍💻 Author
-
-**Radhik**
-
-B.Tech CSE Student
-
-Java | OOP | DSA Learner
+- GitHub: [Radhik5v3](https://github.com/Radhik5v3)
+- LinkedIn: [Radhik S](https://linkedin.com/in/radhik-s)
+- LeetCode: [Radhik060](https://leetcode.com/u/Radhik060/)
 
 ---
 
-⭐ If you like this project, don't forget to star this repository.
+⭐ If you find this project useful, consider giving it a star!
