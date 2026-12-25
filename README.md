@@ -19,7 +19,10 @@ Managing employee information manually can be time-consuming and difficult to ma
 This project provides a simple digital solution to organize employee records, reduce manual work, and improve data management.
 
 ## 🚀 Features
+## 📸 Screenshots
 
+### Admin Login
+![Admin Login](images/login.png)
 - Admin Login and Authentication
 - Interactive Employee Dashboard
 - Add New Employees
