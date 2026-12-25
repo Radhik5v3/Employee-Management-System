@@ -1,201 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HR Portal | Admin Login</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Arial, sans-serif;
-}
+    <title>Admin Login</title>
 
-body {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #101c3a, #263b70, #536ba5);
-    padding: 20px;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
 
-.login-container {
-    width: 100%;
-    max-width: 950px;
-    min-height: 550px;
-    display: flex;
-    background: white;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 25px 60px rgba(0,0,0,0.3);
-}
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #182848, #4b6cb7);
+        }
 
-.left-panel {
-    width: 50%;
-    background: linear-gradient(145deg, #172554, #2563eb);
-    color: white;
-    padding: 60px 40px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
+        .login-box {
+            background: white;
+            padding: 40px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
 
-.logo {
-    font-size: 35px;
-    margin-bottom: 25px;
-}
+        h2 {
+            text-align: center;
+            color: #182848;
+            margin-bottom: 10px;
+        }
 
-.left-panel h1 {
-    font-size: 34px;
-    margin-bottom: 20px;
-}
+        p {
+            text-align: center;
+            color: #777;
+            margin-bottom: 25px;
+        }
 
-.left-panel p {
-    color: #dbeafe;
-    line-height: 1.8;
-    font-size: 15px;
-}
+        input {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+        }
 
-.right-panel {
-    width: 50%;
-    padding: 65px 45px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #182848;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+    </style>
 
-.right-panel h2 {
-    font-size: 29px;
-    color: #172554;
-    margin-bottom: 10px;
-}
-
-.subtitle {
-    color: #777;
-    margin-bottom: 35px;
-    font-size: 14px;
-}
-
-label {
-    display: block;
-    margin-bottom: 8px;
-    color: #333;
-    font-weight: 600;
-    font-size: 14px;
-}
-
-input {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    margin-bottom: 22px;
-    outline: none;
-    font-size: 14px;
-}
-
-input:focus {
-    border-color: #2563eb;
-}
-
-button {
-    width: 100%;
-    padding: 15px;
-    background: #2563eb;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: #172554;
-}
-
-.footer {
-    text-align: center;
-    color: #999;
-    font-size: 12px;
-    margin-top: 35px;
-}
-
-@media(max-width: 650px) {
-    .login-container {
-        flex-direction: column;
-    }
-
-    .left-panel, .right-panel {
-        width: 100%;
-        padding: 35px 25px;
-    }
-
-    .left-panel h1 {
-        font-size: 27px;
-    }
-}
-</style>
 </head>
 
 <body>
 
-<div class="login-container">
-
-    <div class="left-panel">
-        <div class="logo">✦ HR PORTAL</div>
-
-        <h1>Welcome to Your Workforce Management System</h1>
-
-        <p>
-            Manage your employees, organize departments,
-            track workforce information and simplify
-            your organization's HR operations.
-        </p>
-    </div>
-
-    <div class="right-panel">
+    <div class="login-box">
 
         <h2>Admin Login</h2>
 
-        <p class="subtitle">
-            Sign in to access your management dashboard.
-        </p>
+        <p>Employee Management System</p>
 
         <form id="loginForm">
 
-            <label>Username</label>
-            <input type="text" id="username"
-            placeholder="Enter your username" required>
+            <input type="email" id="email"
+                placeholder="Enter Admin Email" required>
 
-            <label>Password</label>
             <input type="password" id="password"
-            placeholder="Enter your password" required>
+                placeholder="Enter Password" required>
 
-            <button type="submit">Sign In →</button>
+            <button type="submit">Login</button>
 
         </form>
 
-        <div class="footer">
-            © 2026 HR Portal. All rights reserved.
-        </div>
-
     </div>
 
-</div>
-
-<script>
-document.getElementById("loginForm").addEventListener("submit",
-function(event) {
-    event.preventDefault();
-
-    alert("Login interface created! Authentication will be connected next.");
-});
-</script>
+    <script type="module" src="login.js"></script>
 
 </body>
 </html>

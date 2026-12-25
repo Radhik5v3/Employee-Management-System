@@ -8,39 +8,83 @@
 </head>
 <body>
 
-    <header>
-        <h1>Employee Management System</h1>
-        <p>Manage Your Employees Easily</p>
-    </header>
-
-    <div class="container">
-        <h2>Add Employee</h2>
-
-        <form id="employeeForm">
-            <input type="text" id="name" placeholder="Employee Name" required>
-            <input type="text" id="position" placeholder="Position" required>
-            <input type="text" id="department" placeholder="Department" required>
-            <input type="number" id="salary" placeholder="Salary" required>
-            <button type="submit">Add Employee</button>
-        </form>
-
-        <h2>Employee Details</h2>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Name</th>
-                    <th>Position</th>
-                    <th>Department</th>
-                    <th>Salary</th>
-                    <th>Action</th>
-                </tr>
-            </thead>
-            <tbody id="employeeList"></tbody>
-        </table>
+    <div class="sidebar">
+        <h2>EMS</h2>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#addEmployee">Add Employee</a>
+            <a href="#employeeDetails">Employees</a>
+        </nav>
     </div>
 
-    <script src="script.js"></script>
+    <main class="main-content">
+
+       <header class="dashboard-header">
+
+    <div>
+        <h1>Employee Dashboard</h1>
+        <p>Welcome to Employee Management System</p>
+    </div>
+
+    <button id="logoutBtn" class="logout-btn">
+        Logout
+    </button>
+
+</header>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Employees</h3>
+                <h2 id="totalEmployees">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Departments</h3>
+                <h2 id="totalDepartments">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Salary</h3>
+                <h2 id="totalSalary">₹0</h2>
+            </div>
+        </section>
+
+        <section class="container" id="addEmployee">
+            <h2>Add Employee</h2>
+
+            <form id="employeeForm">
+                <input type="text" id="name" placeholder="Employee Name" required>
+                <input type="text" id="position" placeholder="Position" required>
+                <input type="text" id="department" placeholder="Department" required>
+                <input type="number" id="salary" placeholder="Salary" min="0" required>
+                <button type="submit">Add Employee</button>
+            </form>
+        </section>
+
+        <section class="container" id="employeeDetails">
+            <h2>Employee Details</h2>
+
+            <input type="text" id="search" placeholder="Search employee by name...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Position</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="employeeList"></tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+
 </body>
 </html>
